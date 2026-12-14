@@ -1,7 +1,8 @@
 import os
 
+# Polish pass: kept the dying wish, made the sandwich count sting more.
 LINE = (
-    "Three percent left, and you spent me on 400 photos of a sandwich. "
+    "Three percent left, and you spent me on 400 photos of one sandwich. "
     "Tell the group chat I died doing what you loved."
 )
 
